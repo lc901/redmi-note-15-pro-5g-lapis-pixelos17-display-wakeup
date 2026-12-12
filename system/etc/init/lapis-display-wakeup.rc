@@ -1,0 +1,9 @@
+on post-fs-data
+    start lapis-display-wakeup
+
+service lapis-display-wakeup /system/bin/sh /system/bin/lapis-display-wakeup.sh
+    class late_start
+    user root
+    group root
+    disabled
+    seclabel u:r:init:s0
